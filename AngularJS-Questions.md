@@ -4,10 +4,13 @@
 <br>
 
 ##2 What is the difference between angularJS and angular
-`
+
+                    ##  AngularJS (1.X)        ## Angular(2,4,5,6,7,8,9,10) <br>
+
 ***
-`.                 ##  AngularJS (1.X)           ## Angular(2,4,5,6,7,8,9,10) <br>
-Language.            JavaScript.               TypeScript <br>
+
+Language.          
+  JavaScript.               TypeScript <br>
 Architecture.         Controller              Component<br>
 Mobile Compliant       NO                           YES<br>
 CLI.                   No                           YES<br>
