@@ -3,7 +3,7 @@
 >Ans:
 <br>
 
-##2 What is the difference between angularJS and angular
+**2 What is the difference between angularJS and angular
 
                     ##  AngularJS (1.X)        ## Angular(2,4,5,6,7,8,9,10)
 
