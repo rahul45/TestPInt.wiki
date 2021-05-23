@@ -21,3 +21,18 @@ The tree is also known as a **recursive data structure**. A tree can be defined 
 
 6. **N-Ary Tree** <br>
 >The maximum number of children in this type of tree with a node is N. A binary tree is a two-year tree, as at most 2 children in every binary tree node. A complete N-ary tree is a tree where kids of a node either are 0 or N.
+
+#### Why tree?
+
+***
+1. One reason to use trees might be because you want to store information that naturally forms a hierarchy. For example, the file system on a computer: 
+2. Trees (with some ordering e.g., BST) provide moderate access/search (quicker than Linked List and slower than arrays). 
+3. Trees provide moderate insertion/deletion (quicker than Arrays and slower than Unordered Linked Lists). 
+4. Like Linked Lists and unlike Arrays, Trees don’t have an upper limit on number of nodes as nodes are linked using pointers.
+Main applications of trees include: 
+1. Manipulate hierarchical data. 
+2. Make information easy to search (see tree traversal). 
+3. Manipulate sorted lists of data. 
+4. As a workflow for compositing digital images for visual effects. 
+5. Router algorithms 
+6. Form of a multi-stage decision-making (see business chess). 
