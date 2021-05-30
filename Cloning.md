@@ -87,3 +87,5 @@ public class ShallowCopyInJava
 }
 
 ***
+
+![image](/images/ShallowCopy.png)
