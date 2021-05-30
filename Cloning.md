@@ -88,4 +88,4 @@ public class ShallowCopyInJava
 
 ***
 
-![image](/images/ShallowCopy.png)
+![image](https://github.com/rahul45/TestPInt/blob/dev/images/ShallowCopy.png)
