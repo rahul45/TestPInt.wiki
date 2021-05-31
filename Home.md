@@ -33,7 +33,7 @@ There are two types of threads in java. One is User Thread and another one is Da
 
 
 
-![image](UserVsDaemon.png)
+![image](https://github.com/rahul45/TestPInt/blob/dev/images/UserVsDaemon.png)
 
 | User Threads                                                                                                	| Daemon Threads                                                                                                         	|
 |-------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------	|
