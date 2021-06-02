@@ -49,9 +49,13 @@ above command will generate the component dir with all the three file included
 * template file
 * style file
 * typeScript file
+
 > -it : inline template
+
 > c : component
+
 > g : global
+
 > -is : inline style
  
 ***
