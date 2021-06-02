@@ -13,6 +13,8 @@
 | SEO              	| NO              	| Yes            	|
 | Server Side      	| NO              	| Yes            	|
 
+**Angular 2 vs Angular 4**
+
 | Angular 2                                                                       	| Angular 4                                                                                                                                   	|
 |---------------------------------------------------------------------------------	|---------------------------------------------------------------------------------------------------------------------------------------------	|
 | The code generated using Angular 2 is bigger, and the file size is also larger. 	| Angular 4.0 has reduced the bundled file size by 60%. Thus code generated is reduced which helps to accelerate the application performance. 	|
@@ -21,7 +23,7 @@
 | There is no animation feature offers in Angular 2.                              	| Animation features are pulled out of @angular/core and included into their package                                                          	|
 
 
-
+**Angular 4 vs Angular 5**
 
 
 | Angular 4                                                                                                                                     	| Angular 5                                                                                   	|
