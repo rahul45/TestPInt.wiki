@@ -37,3 +37,19 @@ Now if you want to switch in between you can use below command and that profile 
 
 There is another way also using scope
 >npm login --scope=@company-scope --registry=https://registry.company-registry.npme.io/
+
+***
+
+**To generate component using angluar cli**
+
+> ng g c component-name -it -is
+
+above command will generate the component dir with all the three file included
+
+* template file
+* style file
+* typeScript file
+>-it : inline template
+> -is : inline style
+ 
+***
