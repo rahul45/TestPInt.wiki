@@ -1,6 +1,6 @@
 #                                                       **DESIGN PATTERN**
 
-1. **Singleton**
+## 1. **Singleton**
 **Definition:** <br>
 The singleton pattern is a design pattern that restricts the instantiation of a class to one object.  
 
