@@ -25,7 +25,7 @@ The singleton pattern is a design pattern that restricts the instantiation of a 
 Here we have declared getInstance() static so that we can call it without instantiating the class. The first time getInstance() is called it creates a new singleton object and after that it just returns the same object. Note that Singleton obj is not created until we need it and call getInstance() method. This is called lazy instantiation.
 The main problem with above method is that it is not thread safe. Consider the following execution sequence.
 
- ![image](singleton-1.png)
+ ![image](https://github.com/rahul45/TestPInt/blob/dev/images/singleton-1.png)
 
 This execution sequence creates two objects for singleton. Therefore this classic implementation is not thread safe.
 
