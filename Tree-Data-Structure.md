@@ -38,7 +38,11 @@ Main applications of trees include:
 6. Form of a multi-stage decision-making (see business chess). 
 
 
-ORDER: 
-(a) Inorder (Left, Root, Right) : 4 2 5 1 3 
-(b) Preorder (Root, Left, Right) : 1 2 4 5 3 
-(c) Postorder (Left, Right, Root) : 4 5 2 3 1
+**ORDER:** 
+
+(a) Inorder (Left, Root, Right) 
+ 
+(b) Preorder (Root, Left, Right) 
+
+(c) Postorder (Left, Right, Root)
+
