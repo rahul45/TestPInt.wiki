@@ -53,6 +53,21 @@ There are following types of method references in java:
 3. Reference to a constructor.
 >ClassName::new  
 
+     interface Messageable{  
+         Message getMessage(String msg);  
+     }  
+     class Message{  
+          Message(String msg){  
+            System.out.print(msg);  
+            }  
+        }  
+     public class ConstructorReference {  
+       public static void main(String[] args) {  
+             Messageable hello = Message::new;  
+             hello.getMessage("Hello");  
+           }  
+        }  
+
 ![image](types-of-method-references.jpg)
 
 
