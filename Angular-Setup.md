@@ -59,3 +59,9 @@ above command will generate the component dir with all the three file included
 > -is : inline style
  
 ***
+
+**Angular CLI Setup **
+
+>> npm install -g @angular/cli
+or 
+>> npm i -g @angular/cli
