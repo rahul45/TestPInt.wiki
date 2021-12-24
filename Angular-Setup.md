@@ -8,6 +8,8 @@ You can configure your npm client to publish to and install from your private np
 * Using npmrc to managing multiple profiles for different registries
 * Configuring scopes to point to different registries
 
+Note- In windows .npmrc file will be inside the C:\Users\<username>.
+
 **Setting your company's npm Enterprise registry as your default registry**
 >npm config set registry https://registry.your-registry.npme.io/
 
